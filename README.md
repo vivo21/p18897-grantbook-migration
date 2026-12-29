@@ -1,4 +1,4 @@
-【p18897 [客户代发] B5 重构迁移·Django + Postgres·困难·#09884】solver workspace / 2026-12-29
+【p18897 [客户代发] B5 重构迁移·Django + Postgres·困难·#09884】solver workspace / 2026-12-30（v4）
 
 # grantbook —— 社区基金会捐赠与拨款台账（重构迁移题）· 做题者工作区
 
@@ -7,6 +7,11 @@ Django 项目 + 旧 SQLite 现场 + 只读判分器 + 离线依赖。参考解�
 （它们属于单独的 solution 包，只提供给买家/审核方，不会发给做题者）。
 
 全部数据为合成（SEED=20261225），代码为原创，许可见 `LICENSE`（MIT）。
+
+> v4（订单消息 #6182）：基线共享 `ledger/util.py` 的 `iso_z` / `local_period` / `local_date_str`
+> 与 CSV「发生日期」已改为显式四位年份格式化（跨平台；`0001-01-01T00:00:00Z` 不会写成
+> `1-01-01T00:00:00Z`），`verifier/test_07_bounds.py` 的 e4 增加年 1 CSV 日期四位断言；
+> 用例仍为 7 文件 32 例。契约见 `TASK.md` §3/§4/§8。
 
 ## 你拿到什么
 
